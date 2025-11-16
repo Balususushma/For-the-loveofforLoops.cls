@@ -1,0 +1,24 @@
+public static void forTheLoveOfForLoops() {
+
+        //1. Take a look at the loop below.  It's commented out since it can't run as is.
+        // Can you replace the ?? with the number that makes sense based on the comments?
+        // Remove the slashes and compile.
+        // Can you add an extra counter variable so that you can print out how many times the loop ran in total?
+The condition i < 5 makes the loop run when i = 0, 1, 2, 3, and 4 (5 times total).
+        Integer loopCounter = 0;
+This loop should run 5 times
+for (Integer i = 0; i < 5; i++) {
+loopCounter++;
+System.debug('The first loop ran ' + loopCounter + ' times in total');
+
+//Brain teaser:  Below is a loop that iterates through a list.  Can you change it to use the traditional For Loop syntax?  It should print out
+        //each account name in the debug log when you're done.
+        //Use the list size (accountList.size()) to tell you how many loops, and use indexing to fetch values (a[index])
+List<Account> accountList = [SELECT Id, Name FROM Account LIMIT 5];
+*for (Account a : accountList) {
+    System.debug('Account Name: ' + a.name);
+}*/
+for (Integer i = 0; i < accountList.size(); i++){
+Account a = accountList.get(i);
+System.debug('Account Name: ' + a.name);
+}
